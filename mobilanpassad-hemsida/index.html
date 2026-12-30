@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mobilanpassad hemsida: så testar du din sajt i mobilen | Strand Performance</title>
+<meta name="description" content="Vad en mobilanpassad hemsida är, varför Google bedömer mobilversionen av din sajt, hur du testar den på fem minuter och vilka fel som är vanligast.">
+<meta name="theme-color" content="#060B14">
+<link rel="canonical" href="https://strandperformance.se/mobilanpassad-hemsida/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:url" content="https://strandperformance.se/mobilanpassad-hemsida/">
+<meta property="og:site_name" content="Strand Performance">
+<meta property="og:title" content="Mobilanpassad hemsida: så ser du om din sajt fungerar i mobilen">
+<meta property="og:description" content="Vad mobilanpassad betyder, varför det påverkar både kunder och Google, och ett test du kan göra med din egen telefon.">
+<meta property="og:image" content="https://strandperformance.se/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Strand Performance",
+     "item": "https://strandperformance.se/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Mobilanpassad hemsida",
+     "item": "https://strandperformance.se/mobilanpassad-hemsida/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://strandperformance.se/mobilanpassad-hemsida/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Hur vet jag om min hemsida är mobilanpassad?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Öppna den i telefonen. Kan du läsa texten utan att zooma, trycka på telefonnumret och slippa skrolla i sidled är grunden på plats. Hemsidekollen ger dessutom Googles egna poäng för din sajt."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Påverkar mobilanpassning placeringen på Google?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ja. Google läser och bedömer mobilversionen av sajten. En sida som är långsam eller svår att använda i mobilen har sämre förutsättningar att synas, även om innehållet är bra."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Räcker det att mallen är responsiv?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Det är en bra start men ingen garanti. Tunga bilder, popup-rutor och små knappar kan göra även en responsiv mall svår att använda. Testa alltid på en riktig telefon."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Behöver jag en separat mobilsajt eller en app?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nej. Separata mobilsajter var vanliga förr men ger dubbelt underhåll. En responsiv sajt som anpassar sig efter skärmen är standard i dag, och en app behövs inte för att kunder ska hitta och kontakta dig."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+@font-face{font-family:"Archivo";src:url("/archivo.woff2") format("woff2-variations"),url("/archivo.woff2") format("woff2");font-weight:300 900;font-stretch:62% 125%;font-style:normal;font-display:swap}
+:root{
+  --bg:#060B14; --bg2:#0B1320; --ink:#F1F4F3; --muted:#A7B4BF; --line:rgba(241,244,243,.14);
+  --sun:#F4A259; --sun-ink:#1B0E03; --tide:#7FC4C2;
+  --font:"Archivo","Helvetica Neue",Arial,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#060B14}
+body{background:
+  radial-gradient(120% 60% at 70% 0%, rgba(244,162,89,.16), transparent 60%),
+  linear-gradient(#0A1220, #060B14 60%);
+  color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.6;min-height:100svh}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--sun);outline-offset:3px;border-radius:6px}
+.wrap{width:min(760px,100% - 32px);margin-inline:auto}
+header{padding:18px 0}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:34px;height:34px}
+.brand b{font-stretch:125%;font-weight:800;font-size:14px;line-height:1;display:block}
+.brand small{display:block;font-size:10px;letter-spacing:.24em;margin-top:3px}
+.crumb{margin-top:24px;font-size:13px;color:var(--muted)}
+.crumb a{text-decoration:underline;text-underline-offset:3px}
+h1{font-size:clamp(32px,7.6vw,54px);line-height:1;font-weight:800;font-stretch:125%;letter-spacing:-.02em;margin-top:14px}
+.lead{color:var(--muted);margin-top:16px;max-width:56ch;font-size:18px}
+article{margin-top:44px}
+article h2{font-size:clamp(22px,4.6vw,30px);font-weight:800;font-stretch:112%;letter-spacing:-.01em;margin-top:44px}
+article h3{font-size:18px;font-weight:800;font-stretch:112%;margin-top:22px}
+article p{margin-top:14px;max-width:64ch}
+article p,article li{color:#DCE3E8}
+article ul,article ol{margin-top:14px;padding-left:22px;display:grid;gap:8px;max-width:64ch}
+article strong{color:var(--ink);font-weight:800}
+.table-wrap{margin-top:20px;overflow-x:auto;border-radius:16px;box-shadow:inset 0 0 0 1px var(--line)}
+table{width:100%;border-collapse:collapse;background:var(--bg2);font-size:15px;min-width:520px}
+th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+tr:last-child td{border-bottom:0}
+.note{margin-top:20px;background:var(--bg2);border-radius:16px;padding:18px 20px;box-shadow:inset 0 0 0 1px var(--line);font-size:15px;color:var(--muted)}
+.faq{margin-top:16px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 44px 18px 0;font-size:17px;font-weight:700;position:relative;line-height:1.35}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:4px;top:50%;width:26px;height:26px;margin-top:-13px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line);background:linear-gradient(currentColor 0 0) center/10px 1.5px no-repeat,linear-gradient(currentColor 0 0) center/1.5px 10px no-repeat;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq .ans{color:var(--muted);padding:0 30px 20px 0;max-width:58ch}
+.cta{margin-top:48px;background:linear-gradient(135deg,rgba(244,162,89,.16),rgba(127,196,194,.1));border-radius:22px;padding:26px;box-shadow:inset 0 0 0 1px var(--line)}
+.cta h2{margin-top:0;font-size:clamp(24px,5.5vw,32px);font-weight:800;font-stretch:112%;line-height:1.05}
+.cta p{color:var(--muted);margin-top:10px;max-width:52ch}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-weight:700;font-size:16px;border-radius:999px;padding:14px 24px;text-decoration:none;cursor:pointer;border:0;background:var(--sun);color:var(--sun-ink);white-space:nowrap;margin-top:18px}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+footer{margin-top:64px;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer nav{display:flex;gap:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="/">
+      <svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="18.5" stroke="currentColor" stroke-width="1.5"/><path d="M13 21.5a7 7 0 0 1 14 0z" fill="#F4A259"/><path d="M7 24.5c3-2.2 6-2.2 9 0s6 2.2 9 0 6-2.2 8 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M10 29c2.6-1.8 5.3-1.8 8 0s5.3 1.8 8 0 4.4-1.4 5 0" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" opacity=".6"/></svg>
+      <span><b>STRAND</b><small>PERFORMANCE</small></span>
+    </a>
+  </header>
+
+    <main>
+    <p class="crumb"><a href="/">Startsida</a> / Mobilanpassad hemsida</p>
+    <h1>Mobilanpassad hemsida</h1>
+    <p class="lead">Kort svar: en mobilanpassad hemsida går att läsa och använda i telefonen utan att man behöver zooma, och den laddar snabbt även på mobilnät. Google bedömer sajter utifrån hur de fungerar i mobilen, så det påverkar både kunderna och synligheten. Så testar du din egen sajt.</p>
+
+    <article>
+      <h2>Vad betyder mobilanpassad?</h2>
+      <p>Det är mer än att sidan går att öppna i telefonen. En mobilanpassad sajt, ofta kallad responsiv, ändrar layout efter skärmen. Texten blir läsbar utan att du nyper för att zooma, menyn fälls ihop, bilderna krymper och knapparna blir stora nog för en tumme. Allt innehåll finns kvar, bara i en annan ordning.</p>
+      <p>Motsatsen är en sajt byggd för datorskärm som telefonen krymper ihop. Besökaren ser då en miniatyr av hela sidan med text i myrstorlek. Det var vanligt för tio år sedan och finns kvar på många småföretags sajter som inte gjorts om sedan dess.</p>
+
+      <h2>Varför det spelar roll för ett litet företag</h2>
+      <p>Den som letar efter en hantverkare, en frisör eller en verkstad gör det ofta i telefonen, i bilen på lunchen eller i soffan på kvällen. Hen jämför två eller tre sajter och ringer den som är lättast att förstå. Är din sida svår att läsa, eller måste man leta efter telefonnumret, går samtalet till någon annan, även om du är bättre.</p>
+      <p>Google tittar dessutom på mobilversionen när sajten bedöms. Google läser webben med en sökrobot som beter sig som en mobiltelefon, så det som syns i mobilen är det som indexeras och värderas. Innehåll som bara finns i datorversionen räknas i praktiken inte. En sajt som fungerar dåligt i mobilen har därför sämre förutsättningar att synas, hur fin den än är på en stor skärm. Mer om det i <a href="/varfor-syns-inte-min-hemsida-pa-google/">Varför syns inte min hemsida på Google?</a></p>
+
+      <h2>Testa din sajt på fem minuter</h2>
+      <p>Du behöver inga verktyg för att få en första bild. Ta fram telefonen och gå igenom din egen sajt:</p>
+      <ol>
+        <li><strong>Läs startsidan utan att zooma.</strong> Går det, eller måste du nypa och dra?</li>
+        <li><strong>Tryck på telefonnumret.</strong> Ringer telefonen upp, eller är numret bara text eller en bild?</li>
+        <li><strong>Öppna menyn</strong>, gå till en undersida och sedan tillbaka till startsidan.</li>
+        <li><strong>Fyll i kontaktformuläret.</strong> Kommer rätt tangentbord upp för e-post och telefonnummer, och går knappen att träffa?</li>
+        <li><strong>Vrid telefonen</strong> och se att inget hamnar utanför skärmen eller måste skrollas i sidled.</li>
+        <li><strong>Stäng av wifi</strong> och ladda sidan på mobilnätet. Hur länge tittar du på en tom skärm?</li>
+      </ol>
+      <p>Vill du ha siffror lägger du in adressen i <a href="/hemsidekoll/">hemsidekollen</a>. Den kör Googles eget test, mätt som en mobiltelefon på ett långsammare nät, och ger poäng från 0 till 100 för hastighet, SEO, tillgänglighet och teknik. Du ser också vad som bör åtgärdas först.</p>
+
+      <h2>Vanliga problem och vad de beror på</h2>
+      <ul>
+        <li><strong>Liten text och knappar som ligger tätt.</strong> Sajten saknar en riktig mobillayout eller har bara anpassats delvis. En tumregel är brödtext på minst 16 pixlar och knappar som är minst lika stora som en fingertopp, med luft emellan.</li>
+        <li><strong>Tunga bilder.</strong> En bild direkt från kameran kan väga flera megabyte. På datorn med fiber märks det knappt, men i mobilen står sidan tom i flera sekunder. Bilderna ska skalas ner till den storlek de visas i och sparas i ett modernt format som WebP.</li>
+        <li><strong>Popup-rutor som täcker hela skärmen.</strong> Erbjudanden och cookierutor som är svåra att stänga på en liten skärm får besökare att lämna. Google har länge räknat påträngande popup-fönster i mobilen som en dålig upplevelse.</li>
+        <li><strong>Telefonnummer som inte går att trycka på.</strong> Ett nummer i en bild, eller utan rätt länk, tvingar kunden att skriva av det. Det är det enklaste att rätta och gör ofta mest för antalet samtal.</li>
+        <li><strong>Sidor som hoppar när de laddar.</strong> Text som flyttar sig när en bild eller banner dyker upp gör att besökaren trycker fel. Googles test mäter det som layoutskift.</li>
+        <li><strong>Gamla tillägg och mallar.</strong> Äldre WordPress-sajter har ofta tillägg som laddar mycket kod på varje sida, även där den inte används.</li>
+      </ul>
+
+      <h2>Laga eller bygga om?</h2>
+      <p>Är sajten byggd de senaste åren i ett modernt verktyg handlar det oftast om justeringar: mindre bilder, större knappar, ett klickbart telefonnummer och en kortare startsida. Är den äldre och saknar mobillayout helt blir det ofta dyrare att lappa än att bygga nytt. Hur du väger det beskrivs i <a href="/ny-hemsida-eller-fornya-den-gamla/">Ny hemsida eller förnya den gamla?</a></p>
+      <p>När vi bygger börjar vi med mobilen och lägger till för större skärmar efteråt, inte tvärtom. Vår egen startsida fick 97 i prestanda och 100 i SEO i Googles mobiltest i september 2026.</p>
+
+      <h2>Vad kostar en mobilanpassad hemsida?</h2>
+      <p>Alla våra sajter är mobilanpassade från start. Det är inget tillval. I <a href="/hemsida-som-tjanst/">Hemsida som tjänst</a> får du en sajt på upp till fem sidor med ringknapp och formulär, hosting, drift och ändringar upp till 30 minuter i månaden för 1 295 kr i månaden exkl. moms, med 0 kr i start och tolv månaders bindning. Priset gäller de tio första kunderna, därefter 1 495 kr i månaden. En skräddarsydd enkel sajt kostar 38 000–55 000 kr exkl. moms och en sajt med funktioner som bokning 70 000–98 000 kr. Drift för en skräddarsydd sajt kostar 1 095 kr i månaden. Läs mer i <a href="/vad-kostar-en-hemsida/">Vad kostar en hemsida?</a></p>
+
+      <h2>Vanliga frågor</h2>
+      <div class="faq">
+<details><summary>Hur vet jag om min hemsida är mobilanpassad?</summary><div class="ans">Öppna den i telefonen. Kan du läsa texten utan att zooma, trycka på telefonnumret och slippa skrolla i sidled är grunden på plats. Hemsidekollen ger dessutom Googles egna poäng för din sajt.</div></details>
+<details><summary>Påverkar mobilanpassning placeringen på Google?</summary><div class="ans">Ja. Google läser och bedömer mobilversionen av sajten. En sida som är långsam eller svår att använda i mobilen har sämre förutsättningar att synas, även om innehållet är bra.</div></details>
+<details><summary>Räcker det att mallen är responsiv?</summary><div class="ans">Det är en bra start men ingen garanti. Tunga bilder, popup-rutor och små knappar kan göra även en responsiv mall svår att använda. Testa alltid på en riktig telefon.</div></details>
+<details><summary>Behöver jag en separat mobilsajt eller en app?</summary><div class="ans">Nej. Separata mobilsajter var vanliga förr men ger dubbelt underhåll. En responsiv sajt som anpassar sig efter skärmen är standard i dag, och en app behövs inte för att kunder ska hitta och kontakta dig.</div></details>
+      </div>
+
+      <div class="cta">
+        <h2>Fungerar din hemsida i mobilen?</h2>
+        <p>Testa den gratis i hemsidekollen och få Googles egna poäng på 30 sekunder. Vill du hellre prata, boka ett kostnadsfritt samtal på 15–20 minuter. Inga krav att gå vidare.</p>
+        <div class="cta-row">
+          <a class="btn" href="/hemsidekoll/">Testa din hemsida gratis</a>
+          <a class="btn ghost" href="/#kontakt">Boka kostnadsfritt samtal</a>
+        </div>
+      </div>
+    </article>
+  </main>
+</main>
+
+  <footer>
+    <span>© <span id="yr"></span> Strand Performance</span>
+    <nav><a href="/#priser">Priser</a><a href="/hemsidekoll/">Gratis hemsidekoll</a><a href="/">Till startsidan</a></nav>
+  </footer>
+</div>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
